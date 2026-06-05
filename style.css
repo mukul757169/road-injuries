@@ -1,0 +1,128 @@
+/* ===== RESET & BASE ===== */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: #f4f6f9;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* ===== HEADER ===== */
+header {
+  background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+  color: white;
+  padding: 70px 40px;
+  text-align: center;
+}
+header h1 { font-size: 2.8rem; font-weight: 700; margin-bottom: 10px; }
+.subtitle { font-size: 1.2rem; color: #a0aec0; }
+
+/* ===== NAV ===== */
+nav {
+  background: white;
+  padding: 14px 40px;
+  display: flex;
+  gap: 30px;
+  justify-content: center;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+  position: sticky;
+  top: 0;
+  z-index: 50;
+}
+nav a {
+  text-decoration: none;
+  color: #555;
+  font-weight: 600;
+  font-size: 0.95rem;
+  padding: 6px 12px;
+  border-radius: 6px;
+  transition: background 0.2s;
+}
+nav a:hover { background: #f0f0f0; color: #1a1a2e; }
+
+/* ===== SECTIONS ===== */
+.story-section {
+  max-width: 1100px;
+  margin: 50px auto;
+  padding: 40px;
+  background: white;
+  border-radius: 14px;
+  box-shadow: 0 2px 20px rgba(0,0,0,0.07);
+}
+.section-text h2 {
+  font-size: 1.7rem;
+  color: #1a1a2e;
+  margin-bottom: 14px;
+  border-left: 4px solid #e74c3c;
+  padding-left: 16px;
+}
+.section-text p {
+  font-size: 1rem;
+  color: #555;
+  margin-bottom: 16px;
+  max-width: 720px;
+}
+.section-text em { color: #888; font-size: 0.9rem; }
+
+/* ===== CHART CONTAINERS ===== */
+.chart-container { width: 100%; margin-top: 30px; }
+.chart-container svg { width: 100%; }
+
+/* ===== TOOLTIP ===== */
+.tooltip {
+  position: absolute;
+  background: rgba(20,20,40,0.92);
+  color: white;
+  padding: 10px 14px;
+  border-radius: 8px;
+  font-size: 0.85rem;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.15s;
+  z-index: 100;
+  line-height: 1.5;
+}
+
+/* ===== FILTERS ===== */
+.filter-container {
+  margin: 16px 0;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.filter-container label { font-weight: 600; color: #444; }
+select {
+  padding: 8px 14px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  background: white;
+  cursor: pointer;
+}
+#state-checkboxes { display: flex; gap: 14px; flex-wrap: wrap; }
+#state-checkboxes label {
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  cursor: pointer;
+  font-size: 0.95rem;
+}
+#state-checkboxes input { cursor: pointer; width: 16px; height: 16px; }
+
+/* ===== AXES ===== */
+.axis text { font-size: 12px; fill: #666; }
+.axis path, .axis line { stroke: #ddd; }
+.axis-label { font-size: 13px; fill: #888; }
+
+/* ===== FOOTER ===== */
+footer {
+  text-align: center;
+  padding: 40px;
+  color: #999;
+  font-size: 0.85rem;
+  border-top: 1px solid #eee;
+  margin-top: 40px;
+}

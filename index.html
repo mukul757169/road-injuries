@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Australia Road Injuries 2011-2021</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="header-content"><h1>Australia's Road Injury Crisis</h1><p class="subtitle">Hospitalised injuries from road crashes, 2011–2021</p></div></header>
+<nav><a href="#section-overview">National Trend</a><a href="#section-roaduser">Road Users</a><a href="#section-firstnations">First Nations</a><a href="#section-states">By State</a></nav>
+<section class="story-section" id="section-overview"><div class="section-text"><h2>A Decade of Rising Injuries</h2><p>Between 2011 and 2021, Australia recorded over <strong>400,000</strong> hospitalised road crash injuries. Total hospitalisations rose by <strong>16%</strong>, peaking in 2019 before a COVID-19 dip in 2020.</p></div><div class="chart-container" id="chart-national-trend"></div></section>
+<section class="story-section" id="section-roaduser"><div class="section-text"><h2>Who is Getting Hurt?</h2><p>Cyclist hospitalisations surged by over <strong>51%</strong> from 2011 to 2021. Use the dropdown to highlight a road user type.</p><div class="filter-container"><label>Highlight: </label><select id="roaduser-select"><option value="all">All users</option><option value="Car driver">Car driver</option><option value="Motorcyclist">Motorcyclist</option><option value="Pedal cyclist">Pedal cyclist</option><option value="Pedestrian">Pedestrian</option></select></div></div><div class="chart-container" id="chart-roaduser"></div></section>
+<section class="story-section" id="section-firstnations"><div class="section-text"><h2>A Deepening Disparity</h2><p>First Nations injuries rose by <strong>90%</strong> from 1,167 in 2011 to 2,220 in 2021. <em>Note: absolute counts only, not population-adjusted.</em></p></div><div class="chart-container" id="chart-firstnations"></div></section>
+<section class="story-section" id="section-states"><div class="section-text"><h2>Which States Are Improving?</h2><p>NSW declined after 2017 while Queensland rose sharply. Toggle states using checkboxes.</p><div class="filter-container"><div id="state-checkboxes"></div></div></div><div class="chart-container" id="chart-states"></div></section>
+<footer><p>Data: BITRE Hospitalised Injury Data 2011-2021. AIHW National Hospital Morbidity Database.</p></footer>
+<script src="https://d3js.org/d3.v7.min.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
